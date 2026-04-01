@@ -1,0 +1,23 @@
+---
+description: Keep marketplace pages aligned with NexusAI marketplace structure and copy style
+globs: src/**/*marketplace*.{ts,tsx}
+alwaysApply: false
+---
+
+# Marketplace Parity Rule
+
+- Preserve this section order unless explicitly requested otherwise:
+  1) Hero
+  2) Stats strip
+  3) Featured models
+  4) Builder capability section
+  5) Labs
+  6) Use cases
+  7) Model comparison
+  8) Budget categories
+  9) Trending
+  10) Newsletter CTA + footer info
+- Keep CTA copy short and action-oriented (`Browse`, `See all`, `Subscribe`).
+- Keep model/comparison tables data-driven from `src/types/marketplaceData.ts`.
+- If table columns change, update both interface and rendering component.
+- Keep labels user-friendly for non-technical users where possible.

@@ -1,0 +1,15 @@
+---
+description: Enforce Nexus AI frontend design consistency for Next.js and MUI components
+globs: src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Frontend Design Consistency
+
+- Use existing layout primitives before creating new wrappers (`AppLayout`, shared section patterns).
+- Prefer theme-driven styles (`palette`, `typography`, `shape`, `spacing`) over arbitrary values.
+- Keep heading hierarchy consistent: page title first, then section titles, then card titles.
+- Reuse existing card patterns (border, radius, hover transition) across new sections.
+- Ensure responsive grid behavior at `xs`, `sm`, `md`, and `lg`.
+- When adding UI data blocks, define/extend TypeScript interfaces in `src/types` first.
+- Keep interactive controls accessible (clear labels, sufficient contrast, no icon-only actions without context).
